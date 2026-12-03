@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+3a0208e268d1497c945ef92b42ac8d319cf1138720d979453b250f850b4dd7b8  Theorems/HajosTheorem/A.lean
+e3520dbdf113abc60f5417fa000b9e9c3d96505d301eddca717a5354d8cda10c  Theorems/HajosTheorem/B.lean
+5c37589cac80d7623b198c221d5ca817834af3612e12e6b3b972ff7f0fec5946  Theorems/HajosTheorem/Equiv.lean
