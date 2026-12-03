@@ -1,0 +1,27 @@
+{
+  "slug": "HajosTheorem",
+  "issue": "TuriMath/hajos-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, \"Hajós's theorem\"; proof follows G. Hajós, Math. Z. 47 (1942) 427–467, §§5, 9–12",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 3},
+  "mathlib_lemmas": [
+    "MonoidAlgebra.coeff_mul_antidiag",
+    "MonoidAlgebra.support_coeff_mul_subset",
+    "MonoidAlgebra.lift",
+    "Subgroup.relIndex_mul_card",
+    "Subgroup.relIndex_sup_right",
+    "ArithmeticFunction.cardFactors_mul",
+    "ArithmeticFunction.cardFactors_apply_prime",
+    "orderOf_pow_of_dvd",
+    "mem_zpowers_iff_mem_range_orderOf",
+    "geom_sum_mul",
+    "Finset.prod_univ_sum",
+    "Nat.prod_primeFactorsList"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Turn 1 found the reductions but could not close the case where every generator lies in the span of the others. Turn 2 read Szabó 2004, which defers the p-group case to Stein–Szabó. Turn 3 read Hajós's own 1942 paper via the GDZ OCR. Its §§9–12 contain a complete group-ring proof for all finite abelian groups, using d(H) = Ω(|H|) and irreducibly vanishing products. That proof is formalized in ℤ[G] (MonoidAlgebra ℤ G). Two steps are simplified against the paper. Satz 21 goes via B·A^p = B. Satz 29 is specialised to H ≤ K. Sätze 26–27 are merged into one strong induction on a weight. The glue splits each simplex [a]_s along the prime factorization of s, and handles repeated powers and a^s = 1 directly."
+}
